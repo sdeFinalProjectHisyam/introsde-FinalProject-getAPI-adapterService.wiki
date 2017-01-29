@@ -6,8 +6,11 @@ Student name: Muhamad Hisyam bin Saimin
 Email: muhamad.binsaimin@studenti.unitn.it
 
 Adaptors layer link the application to the outside world in terms of data. <br />
+
 These services fetch data from external APIs and for this project the external API used are Foresmatic API and Quoteondesign API. <br />
+
 It fetches a random quote one from each of the APIs and used in the client layer to give motivation to the user to keep on hitting his goals. <br />
+
 This layer uses RESTful service.
 
 **Deployed heroku link :**
