@@ -10,7 +10,7 @@ These services fetch data from external APIs and for this project the external A
 It fetches a random quote one from each of the APIs and used in the client layer to give motivation to the user to keep on hitting his goals. <br />
 This layer uses RESTful service.
 
-**Deployed heroku link : **
+**Deployed heroku link :**
 >> https://sdeadapter.herokuapp.com
 
 ## Below are the service endpoint
