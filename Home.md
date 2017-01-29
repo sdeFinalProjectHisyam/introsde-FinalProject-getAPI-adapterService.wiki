@@ -14,7 +14,8 @@ Deployed heroku link :
 
 ## This layer uses RESTful service and below are the endpoint for the service  :
 
-- GET /introsde/adapter/getQuote
+1. GET /introsde/adapter/getQuote
+Fetch random quote from Quoteondesign API.
 >> https://sdeadapter.herokuapp.com/introsde/adapter/getQuote
 
 Fetch random quote from Quoteondesign API.
@@ -27,10 +28,10 @@ Fetch random quote from Quoteondesign API.
 >>  "permalink": "http://quotesondesign.com/?p=940"
 >>}
 
-- GET /introsde/adapter/getQuote2
->> https://sdeadapter.herokuapp.com/introsde/adapter/getQuote2
 
+2. GET /introsde/adapter/getQuote2
 Fetch random quote from Foresmatic API.
+>> https://sdeadapter.herokuapp.com/introsde/adapter/getQuote2
 
 **Example Response**	
 >>{
